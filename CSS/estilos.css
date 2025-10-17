@@ -1,0 +1,405 @@
+/* ======= RESET Y BASE ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Paleta de colores que elegí
+.color1 {color: #ff6250;}
+.color2 {color: #ffa251;}
+.color3 {color: #ffec85;}
+.color4 {color: #fffbd2;}
+.color5 {color: #fffbf4;}
+*/
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #fffbf4;
+  color: #333;
+  padding: 0;
+}
+
+/* ======= HEADER ======= */
+header {
+  background: linear-gradient(80deg, #ffa251, #ff6250);
+  color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 20px 0;
+  position: relative;
+}
+
+/* Contenedor del logo + título */
+.headDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centra el conjunto horizontalmente */
+  position: relative;
+}
+
+/* Logo a la izquierda */
+.headDiv img {
+  position: absolute;
+  left: 20px;
+  top: 40px;
+  transform: translateY(-50%);
+  background: #f5e8d3;
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Título centrado */
+#h1titulo {
+  font-size: 2.2em;
+  font-weight: bold;
+  color: #f5e8d3;
+  text-align: center;
+  margin-top: 5px;
+  animation: aparecer 1.2s ease-in-out;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ======= NAV ======= */
+nav {
+  margin-top: 75px;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  background: #ffa251;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-list a:hover {
+  color: #fffbf4;
+  text-decoration: underline;
+}
+
+/* ======= SECCIÓN NOSOTROS ======= */
+.nosotros {
+  background: #fffbd2;
+  border: 2px solid #ffa251;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nosotros h2 {
+  text-align: center;
+  color: #ff6250;
+  margin-bottom: 15px;
+}
+
+.nosotros p {
+  text-align: justify;
+  color: #333;
+  font-size: 1.05em;
+}
+
+/* ======= HERO ======= */
+.hero {
+  background: url('./media/img/fondo-cocina.jpg') center/cover no-repeat;
+  color: rgb(230, 176, 76);
+  padding: 2px 5px;
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  border-radius: 10px;
+  margin: 5px 0;
+}
+
+
+/* ======= MAIN ======= */
+main {
+  padding: 20px;
+}
+
+section, aside {
+  margin-bottom: 30px;
+}
+
+/* ======= VIDEO ======= */
+#miVideo {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+  border: 2px solid #2eb3e7;
+  border-radius: 10px;
+}
+
+/* ======= TABLA ======= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #ffec85;
+  color: #333;
+}
+
+/* ======= CARDS DE PRODUCTOS ======= */
+.productos {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #fffbd2;
+  border: 2px solid #ffa251;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  
+  /* 🔹 Centramos el contenido internamente */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 10px;
+  color: #ff6250;
+}
+
+.card p {
+  font-size: 0.9em;
+  margin: 8px 0;
+  color: #333;
+}
+
+.card .precio {
+  display: inline-block;
+  margin-top: 10px;
+  background: #ffa251;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.card h3, .card p, .card .precio {
+  margin-bottom: 10px;
+}
+
+/* ======= SECCIÓN SERVICIOS ======= */
+.servicios {
+  text-align: center;
+  margin: 50px 0;
+}
+
+.servicios-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.servicio {
+  background: #fffbd2;
+  border: 2px solid #ffa251;
+  border-radius: 15px;
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.servicio h3 {
+  color: #ff6250;
+  margin-bottom: 10px;
+}
+
+.servicio p {
+  font-size: 0.95em;
+  color: #333;
+}
+
+/* ======= TESTIMONIOS ======= */
+.testimonios {
+  background: #fffbd2;
+  padding: 40px 20px;
+  border-radius: 15px;
+  margin-top: 40px;
+  border: 2px solid #ffa251;
+  text-align: center;
+}
+
+.testimonios h2 {
+  color: #ff6250;
+  margin-bottom: 25px;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+/* 🌟 Grid para los testimonios */
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* 💬 Estilo individual de cada testimonio */
+.testimonios blockquote {
+  background: white;
+  border-left: 5px solid #ffa251;
+  border-radius: 10px;
+  padding: 15px 20px;
+  font-style: italic;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonios blockquote:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+
+/* ======= FORMULARIO ======= */
+form {
+  background: #fffbd2;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ffa251;
+  width: 100%;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  font-weight: bold;
+  color: #ff6250;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #ffa251;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+button:hover {
+  background: #ff6250;
+}
+
+/* ======= IMÁGENES ======= */
+div img {
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* ======= BOTÓN DE VOLVER ARRIBA ======= */
+#btnTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff6250;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+#btnTop:hover { background: #ffa251; }
+
+
+/* ======= FOOTER ======= */
+footer {
+  background: #ffa251;
+  text-align: center;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  border-top: 3px solid #ff6250;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 768px) {
+  #h1titulo {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .hero {
+    font-size: 1.5rem;
+    padding: 60px 15px;
+  }
+}
