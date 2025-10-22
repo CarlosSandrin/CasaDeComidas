@@ -1,192 +1,42 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-16">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="logo.png">
-    <link rel="stylesheet" href="./CSS/estilos.css">
+    <link rel="style" href="./CSS/style.css">
     <title>Delicias Caseras</title>
 </head>
-
 <body>
     <header>
-        <div class="headDiv">
-            <img src="logo.png" alt="Imagen del Logo de la página" width="110" height="130">
-            <h1 id="h1titulo"><u>Delicias Caseras</u> 🍞</h1>
-        </div>
-        <nav>
-            <ul class="nav-list">
-                <li><a href="#">Inicio</a></li>
-                <li><a href="nosotros">Nosotros</a></li>
-                <li><a href="productos">Productos</a></li>
-                <li><a href="servicios">Servicios</a></li>
-                <li><a href="contacto">Contacto</a></li>
-            </ul>
-        </nav>
+        <img src="logo.png" alt="Imagen del Logo de la página" width="130" height="150">
+       <h1 id="titulo">Bienvenidos a la Pàgina de Charly</h1> 
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="">Nosotros</a></li>
+            <li><a href="">Productos</a></li>
+            <li><a href="">Servicios</a></li>
+            <li><a href="">Contacto</a></li>
+        </ul>
+    </nav>
     </header>
     <main>
-        <section class="hero">
-            <h2>Bienvenidos</h2>
-        </section>
-        <section class="nosotros">
-            <h2>Sobre Nosotros</h2>
-            <p>En <strong>"Delicias, Cocina Casera"</strong> nos dedicamos a ofrecerte lo mejor de la cocina tradicional
-                con un toque moderno. Nuestro compromiso es brindarte productos frescos, elaborados con ingredientes de
-                calidad y mucho amor. Ya sea que busques una comida rápida o un plato especial para compartir, aquí
-                encontrarás opciones deliciosas para todos los gustos.</p>
-        </section>
-
-        <!-- <aside>
-            <section>
-                <h3>Una receta rápida</h3>
-                <video id="miVideo" controls muted>
-                    <source src="./media/videos/video.mp4" type="video/mp4">
-                    Tu navegador no soporta la reproducción de video.
-                </video>
-            </section>
-        </aside> -->
-        <section class="productos">
-            <h2><strong>Nuestros Productos</strong></h2>
-            <div class="cards-container">
-                <div class="card">
-                    <img src="./media/img/Pizza.jpg" alt="Pizza">
-                    <h3>Pizzas</h3>
-                    <p>Pizza de muzzarella con tomate y orégano</p>
-                    <span class="precio">$7000</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/Empanadas.jpg" alt="Empanadas">
-                    <h3>Empanadas</h3>
-                    <p>Empanadas de carne cortada a cuchillo</p>
-                    <span class="precio">$1100</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/Sandwich.jpg" alt="Sándwiches">
-                    <h3>Sándwiches</h3>
-                    <p>Sándwiches variados con pan casero</p>
-                    <span class="precio">$6000</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/pastas.jpg" alt="plato con fideos con champignones">
-                    <h3>Pastas</h3>
-                    <p>Platos de Pastas Caseras</p>
-                    <span class="precio">$7900</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/milanesas_caballo.jpg" alt="plato con milanesa a caballo|">
-                    <h3>Milanesas</h3>
-                    <p>Milanesas al plato</p>
-                    <span class="precio">$8600</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/matamPizza.jpg" alt="plato con matambre a la pizza con puré">
-                    <h3>Matambre a la Pizza</h3>
-                    <p>Matambres a la pizza, varias opciones</p>
-                    <span class="precio">$9000</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/vegetariano.jpg" alt="plato con verduras">
-                    <h3>Menú vegetariano</h3>
-                    <p>MVariedad de menú vegetarianos</p>
-                    <span class="precio">$6500</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/asado.jpg" alt="Parrlli con varios cortes de carne">
-                    <h3>Parrillada</h3>
-                    <p>Los mejores cortes a la parrilla! Para compartir con 3 o 4 personas</p>
-                    <span class="precio">$12000</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/menuSemanal.jpg" alt="Varios platos de comida">
-                    <h3>Menues semanales</h3>
-                    <p>Te preramos la comida semanalmente para tu comodidad!</p>
-                    <span class="precio">Consultar Precio</span>
-                </div>
-
-                <div class="card">
-                    <img src="./media/img/guisoLentejas.jpg" alt="Guiso de Lentejas">
-                    <h3>Guisos y Estofados</h3>
-                    <p>Guisos y Estofados preparados en el día!</p>
-                    <span class="precio">$8000</span>
-                </div>
-            </div>
-        </section>
-        <section class="servicios">
-            <h2>Nuestros Servicios</h2>
-            <div class="servicios-container">
-                <div class="servicio">
-                    <h3>🍴 Comida para llevar</h3>
-                    <p>El cliente recoge la comida preparada en el establecimiento.</p>
-                </div>
-                <div class="servicio">
-                    <h3>🎉 Servicio de catering</h3>
-                    <p>Menús personalizados para eventos especiales como cumpleaños y reuniones.</p>
-                </div>
-                <div class="servicio">
-                    <h3>🥗 Pedidos personalizados</h3>
-                    <p>Adaptamos nuestros platos a tus preferencias dietéticas y necesidades especiales.</p>
-                </div>
-                <div class="servicio">
-                    <h3>🤝 Atención al cliente</h3>
-                    <p>Nuestro equipo está dedicado a brindarte una experiencia gastronómica agradable.</p>
-                </div>
-                <div class="servicio">
-                    <h3>🚚 Entrega a domicilio</h3>
-                    <p>Ofrecemos servicio de entrega para que disfrutes de nuestra comida en la comodidad de tu hogar.
-                    </p>
-                </div>
-                <div class="servicio">
-                    <h3>☕ Cafetería</h3>
-                    <p>Disfruta de una variedad de cafés, tés y pastelería casera en un ambiente acogedor.</p>
-                </div>
-            </div>
-        </section>
-        <section class="testimonios">
-            <h2>Opiniones de nuestros clientes</h2>
-            <div class="testimonios-grid">
-                <blockquote>“Las empanadas más ricas del barrio, 100% recomendadas.” – Marta G.</blockquote>
-                <blockquote>“Excelente atención y productos caseros frescos.” – Juan P.</blockquote>
-                <blockquote>“Los mejores Sandwiches que comí en mi vida!.” – Fernando C.</blockquote>
-                <blockquote>“La pizza es espectacular, con masa casera y mucho sabor.” – Laura M.</blockquote>
-                <blockquote>“El menú semanal me salva la vida, comida casera y deliciosa.” – Ana S.</blockquote>
-                <blockquote>“El servicio de catering hizo que mi fiesta fuera inolvidable.” – Carlos R.</blockquote>
-            </div>
+        <section>
+            <p><strong> Bienvenidos Sean Ustedes!</strong></p>
         </section>
         <section>
-            <form action="URL_de_destino" method="post">
-                <fieldset>
-                    <legend>Formulario de Contacto</legend>
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" required><br><br>
-
-                    <label for="email">Correo Electrónico:</label>
-                    <input type="email" id="email" name="email" required><br><br>
-
-                    <label for="mensaje">Mensaje:</label><br>
-                    <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea><br><br>
-                </fieldset>
-                <section>
-                    <button type="submit">Enviar</button>
-                    <button type="reset">Borrar</button>
-                </section>
-            </form>
+            <h2 id="productos">Productos</h2>
+            <p><em>Lorem ipsum, dolor sit amet consectetur <br> adipisicing elit. Ipsa, quae. Expedita excepturi fugiat quibusdam natus. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illo dolore magni, molestiae quo harum quos totam similique numquam quia ab quod iure autem culpa error recusandae delectus ducimus labore dolorem doloremque suscipit officia tempora, aut expedita. Ratione, libero. Aspernatur, corporis! Tempore expedita itaque aperiam laboriosam iusto sequi maiores accusantium unde est a ipsum quam sed obcaecati reiciendis, quo temporibus sint eum quibusdam odit quisquam? Ratione cum obcaecati, debitis eaque quos molestias tempora eos est dolores ad necessitatibus perspiciatis voluptatem suscipit dolore expedita! Consequuntur veritatis debitis reiciendis ducimus error, molestiae molestias et aut! Sed numquam enim minima. Nostrum quo reprehenderit deserunt.</em></p>
         </section>
-        <button id="btnTop">↑</button>
+        <section>
+            <h2 id="contacto">Contacto</h2>
+            <p><s>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quisquam, repellat. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellat exercitationem, totam necessitatibus fuga pariatur dolores! Quasi recusandae adipisci sit, eaque id cumque ratione eveniet. Explicabo ratione animi repellendus reiciendis eum quam necessitatibus dicta quidem! Sint, blanditiis eaque doloremque at saepe ut consectetur aliquam cupiditate facere repudiandae placeat commodi ipsum nemo, quas deleniti enim, suscipit ducimus maxime fugit. Voluptatum quod molestiae ullam praesentium! Eligendi odio quidem ea architecto voluptates eos, harum fuga assumenda blanditiis autem, numquam, optio fugiat laboriosam excepturi ducimus nostrum eius perspiciatis soluta? Necessitatibus nobis, quae harum, quos laudantium animi natus unde est dolorem, aliquam facere velit. Autem, quia?</s></p>
+        </section>
     </main>
 
     <footer>
         Este es el Footer! @CopyRight 2025
     </footer>
-    <script src="./js/js.js"></script>
 </body>
-
 </html>
