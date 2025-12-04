@@ -27,6 +27,12 @@
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
+        <button id="btnAdmin" class="admin-btn">Admin</button>
+
+        <!-- <div class="tema-selector">
+            <label for="temaToggle">Modo Oscuro</label>
+            <input type="checkbox" id="temaToggle">
+        </div>        -->
     </header>
     <main>
         <section class="hero">
@@ -183,6 +189,26 @@
                 </section>
             </form>
         </section>
+        <section id="panelAdmin" class="panel-admin oculto">
+            <h2>Panel Administrador</h2>
+          
+            <p>Sesión iniciada como <strong>admin</strong></p>
+          
+            <h3>Agregar Producto (solo front-end)</h3>
+          
+            <label>Nombre:</label>
+            <input type="text" id="prodNombre">
+          
+            <label>Precio:</label>
+            <input type="number" id="prodPrecio">
+          
+            <button id="agregarProd">Agregar Producto</button>
+          
+            <h3>Productos Cargados</h3>
+            <ul id="listaProductos"></ul>
+          
+            <button id="logout" class="logout-btn">Cerrar sesión</button>
+        </section>          
         <button id="btnTop">↑</button>
     </main>
     <footer class="footer">
@@ -195,7 +221,23 @@
         </div>
         <p>© 2025 Todos los derechos reservados | <strong>Delicias Caseras</strong></p>
     </footer>
+    <div id="modalLogin" class="modal">
+        <div class="modal-content">
+            <span class="cerrar">&times;</span>
+            <h2>Acceso Administrador</h2>
+      
+            <label>Usuario:</label>
+            <input type="text" id="user">
+      
+            <label>Contraseña:</label>
+            <input type="password" id="pass">
+      
+            <button id="btnLogin">Ingresar</button>
+        </div>
+    </div>  
+
     <script src="./js/js.js"></script>
+        
 </body>
 
 
